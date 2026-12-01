@@ -32,5 +32,15 @@
   <main class="container">
     {% block content %}{% endblock %}
   </main>
+  <footer class="site-footer">
+  <div class="footer-content">
+    <p>&copy; 2026 DevBlog · Diyorbek Ismoilov</p>
+    <div class="footer-links">
+      <a href="{% url 'blogapp:post_list' %}">Bosh sahifa</a>
+      <a href="https://github.com/diyorbek-ismoilov" target="_blank">GitHub</a>
+      <a href="#">↑ Tepaga</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
